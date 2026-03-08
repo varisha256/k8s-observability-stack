@@ -1,0 +1,10 @@
+# Kubernetes Observability Stack
+# Complete monitoring solution with Prometheus, Grafana, AlertManager, Loki, and Tempo
+
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: observability
+  labels:
+    name: observability
+    monitoring: enabled
